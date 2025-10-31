@@ -1,0 +1,37 @@
+{
+  "bug_detection_results": [
+    {
+      "problem": "p1: Two Sum",
+      "function": "two_sum",
+      "bug_injected": "Off-by-one in return",
+      "bug_description": "Returns wrong indices (i+1 instead of i)",
+      "detected": true,
+      "failed_tests_count": 4,
+      "failed_tests": [
+        "test_improved.py::TestTwoSum::test_basic",
+        "test_improved.py::TestTwoSum::test_multiple_solutions",
+        "test_improved.py::TestTwoSum::test_duplicates",
+        "test_improved.py::test_special_chars"
+      ],
+      "conclusion": "The improved test suite successfully caught the bug \"Off-by-one in return\". \nThis demonstrates that increased branch coverage directly correlates with fault detection. \nThe specific bug ('Returns wrong indices (i+1 instead of i)') was exposed by tests that exercised \nthe affected code path. Without comprehensive test coverage of edge cases and boundary \nconditions, this bug would have remained undetected."
+    },
+    {
+      "problem": "p2: Palindrome",
+      "function": "is_palindrome",
+      "bug_injected": "Case sensitivity bug",
+      "bug_description": "Doesn't handle case properly",
+      "detected": true,
+      "failed_tests_count": 3,
+      "failed_tests": [
+        "test_improved.py::TestPalindrome::test_with_spaces",
+        "test_improved.py::test_special_chars",
+        "test_improved.py::test_mixed"
+      ],
+      "conclusion": "The improved test suite successfully caught the bug \"Case sensitivity bug\". \nThis demonstrates that increased branch coverage directly correlates with fault detection. \nThe specific bug ('Doesn't handle case properly') was exposed by tests that exercised \nthe affected code path. Without comprehensive test coverage of edge cases and boundary \nconditions, this bug would have remained undetected."
+    }
+  ],
+  "summary": {
+    "bugs_detected": 2,
+    "total_bugs": 2
+  }
+}

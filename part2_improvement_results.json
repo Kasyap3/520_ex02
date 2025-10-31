@@ -1,0 +1,80 @@
+{
+  "problems_improved": [
+    {
+      "problem": "p1: Two Sum",
+      "initial": {
+        "line_percent": 97.5609756097561,
+        "branch_percent": 97.5609756097561,
+        "tests_passed": 1,
+        "notes": "Good coverage"
+      },
+      "final": {
+        "iteration": 2,
+        "line_percent": 98.78048780487805,
+        "branch_percent": 98.78048780487805,
+        "test_count": 0
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "line_percent": 98.78048780487805,
+          "branch_percent": 98.78048780487805,
+          "test_count": 0
+        },
+        {
+          "iteration": 1,
+          "line_percent": 98.78048780487805,
+          "branch_percent": 98.78048780487805,
+          "test_count": 0
+        },
+        {
+          "iteration": 2,
+          "line_percent": 98.78048780487805,
+          "branch_percent": 98.78048780487805,
+          "test_count": 0
+        }
+      ],
+      "converged_at": 3
+    },
+    {
+      "problem": "p2: Palindrome",
+      "initial": {
+        "line_percent": 97.5609756097561,
+        "branch_percent": 97.5609756097561,
+        "tests_passed": 1,
+        "notes": "Good coverage"
+      },
+      "final": {
+        "iteration": 2,
+        "line_percent": 97.5609756097561,
+        "branch_percent": 97.5609756097561,
+        "test_count": 0
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "line_percent": 97.5609756097561,
+          "branch_percent": 97.5609756097561,
+          "test_count": 0
+        },
+        {
+          "iteration": 1,
+          "line_percent": 97.5609756097561,
+          "branch_percent": 97.5609756097561,
+          "test_count": 0
+        },
+        {
+          "iteration": 2,
+          "line_percent": 97.5609756097561,
+          "branch_percent": 97.5609756097561,
+          "test_count": 0
+        }
+      ],
+      "converged_at": 3
+    }
+  ],
+  "summary": {
+    "problems_count": 2,
+    "avg_improvement": 0.6097560975609753
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "baseline_coverage": {
+    "p1: Two Sum": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p2: Palindrome": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p3: Fibonacci": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p4: Valid Parens": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p5: Reverse Words": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p6: Merge Arrays": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p7: Missing Number": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p8: Longest Substring": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p9: Binary Search": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    },
+    "p10: Group Anagrams": {
+      "tests_passed": 1,
+      "line_percent": 97.5609756097561,
+      "branch_percent": 97.5609756097561,
+      "notes": "Good coverage"
+    }
+  }
+}
